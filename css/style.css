@@ -1,0 +1,107 @@
+@import url('./vars.css');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100vh;
+  font-family: var(--main-font);
+  font-size: var(--main-font-size);
+  color: var(--main-color);
+  font-weight: 400;
+  background-color: #e5e5e5;
+}
+
+.container{
+  width: 1140px;
+  padding: 20px;
+  margin: 0 auto;
+  background-color: #3399cc;
+  border: 10px solid #2b81ac;
+}
+.title {
+  font-family: var(--title-font);
+  font-weight: 400;
+  font-size: 21px;
+  color: var(--main-color);
+  margin: 0;
+  padding: 0;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.icon {
+  padding-left: 30px;
+}
+
+.table {
+  text-align: center;
+  width: 100%;
+  margin-bottom: 35px;
+}
+
+table,
+tr,
+td {
+  border: 2px solid white;
+  border-collapse: collapse;
+  color: var(--main-color)
+}
+
+td {
+  padding-top: 25px;
+  padding-bottom: 25px;
+  transition: .15s ease-in;
+  cursor: pointer;
+  opacity: 0.7;
+}
+td:hover{
+  opacity: 1;
+}
+.wi {
+  color: #fff;
+  font-size: 24px;
+  margin-left: 10px;
+}
+.message {
+  font-size: 16px;
+}
+/*  --- bg ---- */
+
+.sky-blue-bg{
+  background-color: #3399cc;
+}
+.blue-100-bg {
+  background-color: #33cccc;
+}
+.violet-bg {
+  background-color: #996699;
+}
+.brown-bg{
+  background-color: #c24747;
+}
+.brown-light-bg{
+  background-color: #e2674a;
+}
+.yellow-100-bg{
+  background-color: #ffcc66;
+}
+.green-100-bg{
+  background-color: #99cc99;
+}
+.gray-100-bg{
+  background-color: #669999;
+}
+.pink-bg{
+  background-color: #cc6699;
+}
+.green-bg{
+  background-color: #339966;
+}
+.violet-light-bg{
+  background-color: #666699;
+}

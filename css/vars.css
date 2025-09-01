@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Aboreto&display=swap');
+
+@font-face {
+  font-family: 'LucidaCustom';   /* name you choose */
+  src: url('../fonts/lucida.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+:root {
+  --main-font-size: 22px;
+  --main-color: #fff;
+}
+
+:root {
+  --main-font: "Lucida Sans Unicode", sans-serif;
+  --title-font: "Aboreto", system-ui;
+}
